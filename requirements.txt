@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+numpy
+pandas
+scikit-learn
+joblib
+Pillow
+requests
+python-dotenv
+matplotlib

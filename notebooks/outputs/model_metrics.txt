@@ -1,0 +1,5 @@
+        Model       MAE       RMSE  R2 Score
+Decision Tree 39.340936 669.765969  0.274084
+Random Forest 39.050202 669.496961  0.274667
+
+Best model: Random Forest

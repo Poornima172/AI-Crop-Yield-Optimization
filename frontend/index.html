@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriVision AI | Smart Agriculture</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">🌱</div>
+            <div>
+                <h2>AgriVision AI</h2>
+                <p>SMART AGRICULTURE</p>
+            </div>
+        </div>
+
+        <p class="nav-label">MAIN MENU</p>
+
+        <nav class="nav-menu">
+            <button class="nav-item active" data-page="dashboard">
+                <span class="nav-icon">▦</span> Dashboard
+            </button>
+
+            <button class="nav-item" data-page="soil">
+                <span class="nav-icon">🌍</span> Soil Analysis
+            </button>
+
+            <button class="nav-item" data-page="prediction">
+                <span class="nav-icon">🌾</span> Crop Prediction
+            </button>
+
+            <button class="nav-item" data-page="weather">
+                <span class="nav-icon">☀️</span> Weather Monitoring
+            </button>
+
+            <button class="nav-item" data-page="recommendations">
+                <span class="nav-icon">💡</span> Recommendations
+            </button>
+
+            <button class="nav-item" data-page="history">
+                <span class="nav-icon">📊</span> Prediction History
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>🌿 Growing smarter with artificial intelligence.</p>
+            <p>AgriVision AI · Version 1.0.0</p>
+        </div>
+
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="mobile-menu" id="mobileMenu">☰</button>
+
+                <div>
+                    <h3 id="pageTitle">Dashboard</h3>
+                    <p>Smart farming intelligence platform</p>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">A</div>
+                <div class="profile-info">
+                    <strong>Farmer Dashboard</strong>
+                    <br>
+                    <small>AgriVision AI User</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <div class="content">
+
+            <!-- DASHBOARD -->
+            <section class="page-section active" id="dashboard">
+
+                <div class="welcome">
+                    <div>
+                        <h1>Welcome to AgriVision AI 🌱</h1>
+                        <p>
+                            Empowering farmers with intelligent crop yield
+                            predictions, soil insights and real-time
+                            weather intelligence.
+                        </p>
+                    </div>
+                    <div class="welcome-icon">🌾</div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Farm Analytics Overview</h2>
+                        <p>Your smart agriculture workspace</p>
+                    </div>
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <p>Yield Predictions</p>
+                            <div class="stat-icon">📈</div>
+                        </div>
+                        <h3 id="predictionCount">0</h3>
+                        <p>Predictions generated</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <p>Soil Analyses</p>
+                            <div class="stat-icon">🌍</div>
+                        </div>
+                        <h3 id="soilCount">0</h3>
+                        <p>Images submitted</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <p>Weather Service</p>
+                            <div class="stat-icon">☁️</div>
+                        </div>
+                        <h3 id="weatherStatus">Ready</h3>
+                        <p>Live API integration pending</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <p>ML Engine</p>
+                            <div class="stat-icon">🤖</div>
+                        </div>
+                        <h3 id="mlStatus">Setup</h3>
+                        <p>Model training in progress</p>
+                    </div>
+
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Smart Farming Tools</h2>
+                        <p>Explore the intelligence features</p>
+                    </div>
+                </div>
+
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h3>AI Soil Analysis</h3>
+                        <p>
+                            Upload soil images to analyze visible
+                            characteristics and receive insights.
+                        </p>
+                        <button class="primary-btn" data-go="soil">
+                            Analyze Soil →
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌾</div>
+                        <h3>Crop Yield Prediction</h3>
+                        <p>
+                            Estimate crop yield using historical
+                            agricultural data.
+                        </p>
+                        <button class="primary-btn" data-go="prediction">
+                            Predict Yield →
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌤️</div>
+                        <h3>Weather Intelligence</h3>
+                        <p>
+                            Monitor local weather conditions
+                            and understand farming risks.
+                        </p>
+                        <button class="primary-btn" data-go="weather">
+                            Check Weather →
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SOIL ANALYSIS -->
+            <section class="page-section" id="soil">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>AI Soil Analysis</h2>
+                        <p>Upload a soil photograph for visual analysis</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Upload Soil Image</h3>
+
+                    <p class="panel-description">
+                        Supported formats: JPG, JPEG and PNG
+                    </p>
+
+                    <label class="upload-box" for="soilImage">
+                        <div style="font-size:38px">📷</div>
+                        <h3>Select Soil Photograph</h3>
+                        <p>Click here to browse your device</p>
+
+                        <input
+                            type="file"
+                            id="soilImage"
+                            accept="image/png,image/jpeg"
+                            hidden
+                        >
+                    </label>
+
+                    <p id="soilFileName" class="status-message">
+                        No image selected.
+                    </p>
+
+                    <div id="soilPreview"></div>
+
+                    <button class="primary-btn" id="soilAnalyze">
+                        Analyze Soil Image
+                    </button>
+
+                    <p id="soilMessage" class="status-message">
+                        The image classification model will be connected
+                        in a later development phase.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- CROP PREDICTION -->
+            <section class="page-section" id="prediction">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Crop Yield Prediction</h2>
+                        <p>
+                            Generate a yield estimate using historical
+                            agricultural data
+                        </p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Farm Information</h3>
+
+                    <p class="panel-description">
+                        Select your location and enter the crop and land details.
+                    </p>
+
+                    <form id="predictionForm">
+
+                        <div class="form-group">
+                            <label for="state">State</label>
+                            <select id="state" required>
+                                <option value="">Loading states...</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="district">District</label>
+                            <select id="district" required disabled>
+                                <option value="">Select state first</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="crop">Crop Type</label>
+                            <select id="crop" required>
+                                <option value="">Loading crops...</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="season">Season</label>
+                            <select id="season" required>
+                                <option value="">Loading seasons...</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="year_start">Agricultural Year</label>
+                            <input
+                                type="number"
+                                id="year_start"
+                                required
+                                step="1"
+                                placeholder="Example: 2012"
+                            >
+                            <small>
+                                Use the starting year, e.g. 2011 for 2011-12.
+                            </small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="area">Land Area (Hectares)</label>
+                            <input
+                                type="number"
+                                id="area"
+                                min="0.01"
+                                max="10000000"
+                                step="0.01"
+                                required
+                                placeholder="Example: 2.5"
+                            >
+                        </div>
+
+                        <button
+                            class="primary-btn"
+                            id="predictButton"
+                            type="submit"
+                        >
+                            Generate Yield Prediction
+                        </button>
+
+                    </form>
+
+                    <p id="predictionMessage" class="status-message">
+                        Connect to the prediction service by entering
+                        your farm details.
+                    </p>
+
+                    <div
+                        id="predictionResult"
+                        class="prediction-result"
+                        hidden
+                    ></div>
+
+                    <p class="panel-description">
+                        Note: This estimate is based on historical data
+                        from 1998–2012. It is not a current-year forecast
+                        and does not use soil or weather measurements.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- WEATHER -->
+            <section class="page-section" id="weather">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Weather Monitoring</h2>
+                        <p>Check current weather for your farming location</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Location Weather</h3>
+
+                    <p class="panel-description">
+                        Live weather information will be provided
+                        through the OpenWeather API.
+                    </p>
+
+                    <div class="form-group">
+                        <label for="city">Enter City</label>
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Example: Bengaluru"
+                        >
+                    </div>
+
+                    <button class="primary-btn" id="weatherSearch">
+                        Get Weather Information
+                    </button>
+
+                    <div id="weatherResult" class="status-message">
+                        Enter a city to check its weather.
+                    </div>
+                </div>
+
+            </section>
+
+            
+<!-- RECOMMENDATIONS -->
+<section class="page-section" id="recommendations">
+
+    <div class="section-heading">
+        <div>
+            <h2>Crop Recommendations</h2>
+            <p>Discover crops with strong historical performance in your district</p>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h3>Farm Location Details</h3>
+
+        <p class="panel-description">
+            Select your location and farming season to explore historical crop performance.
+        </p>
+
+        <div class="form-group">
+            <label for="recommendationState">State</label>
+            <select id="recommendationState">
+                <option value="">Loading states...</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="recommendationDistrict">District</label>
+            <select id="recommendationDistrict" disabled>
+                <option value="">Select state first</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="recommendationSeason">Season</label>
+            <select id="recommendationSeason">
+                <option value="">Loading seasons...</option>
+            </select>
+        </div>
+
+        <button class="primary-btn" id="getRecommendations">
+            Get Crop Recommendations
+        </button>
+
+        <p id="recommendationMessage" class="status-message">
+            Select your farming details to begin.
+        </p>
+
+        <div id="recommendationResults"></div>
+
+        <p class="panel-description">
+            Note: Recommendations are based on historical yield performance
+            from 1998–2012. They do not establish current crop suitability
+            or account for soil nutrients, irrigation, weather, or market prices.
+        </p>
+    </div>
+
+</section>
+
+            <!-- PREDICTION HISTORY -->
+            <section class="page-section" id="history">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Prediction History</h2>
+                        <p>
+                            View your previously generated crop yield predictions
+                        </p>
+                    </div>
+                </div>
+
+                <div class="panel">
+
+                    <div class="history-header">
+                        <div>
+                            <h3>Saved Predictions</h3>
+                            <p class="panel-description">
+                                Your successful predictions are saved
+                                in this browser.
+                            </p>
+                        </div>
+
+                        <button class="primary-btn" id="clearHistory">
+                            Clear History
+                        </button>
+                    </div>
+
+                    <p id="historyMessage" class="status-message">
+                        Loading prediction history...
+                    </p>
+
+                    <div class="history-table-wrapper">
+                        <table class="history-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Crop</th>
+                                    <th>Location</th>
+                                    <th>Season</th>
+                                    <th>Year</th>
+                                    <th>Area (ha)</th>
+                                    <th>Yield (t/ha)</th>
+                                    <th>Production (t)</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="historyTableBody"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+        <!-- END CONTENT -->
+
+    </main>
+    <!-- END MAIN -->
+
+</div>
+<!-- END APP -->
+
+<!-- IMPORTANT: Load JavaScript after all HTML elements -->
+<script src="/js/script.js"></script>
+
+</body>
+</html>
